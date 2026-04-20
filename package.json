@@ -1,0 +1,28 @@
+{
+  "name": "ai-ecom-engine",
+  "version": "1.0.0",
+  "description": "AI-powered ecommerce operating system — product discovery, listing generation, social content, and daily reporting.",
+  "main": "run-daily.js",
+  "scripts": {
+    "daily": "node run-daily.js",
+    "dashboard": "node dashboard/server.js",
+    "discover": "node modules/discovery/index.js",
+    "products": "node pipelines/productPipeline.js",
+    "content": "node pipelines/contentPipeline.js",
+    "report": "node pipelines/reportPipeline.js"
+  },
+  "dependencies": {
+    "@vercel/blob": "^1.1.1",
+    "axios": "^1.6.7",
+    "dayjs": "^1.11.10",
+    "dotenv": "^16.4.5",
+    "express": "^5.2.1",
+    "fs-extra": "^11.2.0",
+    "openai": "^4.28.0",
+    "winston": "^3.11.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT"
+}
